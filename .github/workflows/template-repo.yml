@@ -1,0 +1,7 @@
+name: Template Repository Check
+on: [push]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "✅ This is a template repository. Others can use the green button to copy it."
